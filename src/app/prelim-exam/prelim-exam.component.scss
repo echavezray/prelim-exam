@@ -1,0 +1,74 @@
+* {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+}
+
+
+body {
+ font-family: Arial, sans-serif;
+ font-size: 16px;
+ line-height: 1.5;
+ color: #333;
+ background-color: #f5f5f5;
+}
+
+
+/* [cite: 44-47] Section styling */
+section {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* [cite: 48-52] Grid Container styling */
+.grid-container {
+    display: grid;
+    /* 10 columns per row for large screens */
+    grid-template-columns: repeat(10, 1fr); 
+    gap: 10px;
+    padding: 1.5rem;
+}
+
+/* [cite: 53-61] Grid Item styling */
+.grid-item {
+    border: 1px solid #d3d3d3;
+    border-radius: 8px;
+    background-color: #dedede; /* Default Gray */
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+    color: #333; /* Default text color */
+}
+
+/* [cite: 64, 65] Phase 2: Desktop Layout */
+@media screen and (max-width: 920px) {
+    .grid-container {
+        /* [cite: 66] 8 items per row */
+        grid-template-columns: repeat(8, 1fr);
+    }
+
+    .grid-item {
+        /* [cite: 67] Change to Blue (not too bright) */
+        background-color: #89CFF0; 
+        /* [cite: 68] Complimenting text color */
+        color: #003366; 
+    }
+}
+
+/* [cite: 76-78] Phase 3: Mobile Layout */
+@media screen and (max-width: 460px) {
+    .grid-container {
+        /* [cite: 79] 1 item per row */
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .grid-item {
+        /* [cite: 80] Change to Red (not too bright) */
+        background-color: #FFcccb; 
+        /* [cite: 81] Complimenting text color */
+        color: #8b0000; 
+    }
+}
